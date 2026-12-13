@@ -1,0 +1,46 @@
+header{
+ font-family: "Arial Black", sans-serif;
+  background: #FFD54F;
+  padding: 8px;
+  border-radius: 12px;
+ 
+
+  
+  }
+main h1{
+  text-align: center;
+  font-family: "Arial Black", sans-serif;
+  
+}
+main h2{
+  font-family: arial;
+  background: #9575CD;
+   border-radius: 8px;
+  padding: 8px;
+}
+footer h1{
+  font-family: "Arial Black", sans-serif;
+  text-align:center;
+}
+footer {
+  font-family: arial;
+}
+footer h2{
+  font-family: arial;
+  background: #9575CD;
+   padding: 10px;
+  border-radius: 12px;
+}
+html{
+  padding: 7px;
+  border: 12px double #FFD54F
+    ;
+}
+img{
+  border: 5px solid #FFFFFF;}
+
+  img{
+    width:300px;
+    margin: 15px;
+    padding: 15px;
+  }
